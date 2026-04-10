@@ -1,0 +1,50 @@
+body {
+  font-family: Arial;
+  background: #f6f7fb;
+}
+
+.container {
+  width: 60%;
+  margin: auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  background: #d1d5ff;
+  cursor: pointer;
+}
+
+.submit {
+  width: 100%;
+  background: #8b93ff;
+  color: white;
+  margin-top: 20px;
+}
+
+.fileCard {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: 10px;
+}
