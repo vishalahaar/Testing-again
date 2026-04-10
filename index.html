@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Receiving</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h2>Receiving</h2>
+    <div>
+      <button onclick="showUpload()">Upload</button>
+      <button onclick="showFiles()">View Files</button>
+    </div>
+  </div>
+
+  <!-- UPLOAD PAGE -->
+  <div id="uploadPage">
+    <h1>Upload File</h1>
+
+    <input id="party" placeholder="Party Name" />
+
+    <div class="row">
+      <input type="date" id="dispatch" />
+      <input type="date" id="receive" />
+    </div>
+
+    <div class="row">
+      <input id="vehicle" placeholder="Vehicle No." />
+      <input id="bill" placeholder="Bill No." />
+    </div>
+
+    <input type="file" id="file" />
+
+    <button class="submit" onclick="saveData()">Submit</button>
+  </div>
+
+  <!-- VIEW FILES -->
+  <div id="filesPage" style="display:none">
+    <h1>Uploaded Files</h1>
+
+    <div class="row">
+      <select id="monthFilter" onchange="renderFiles()">
+        <option value="">All Months</option>
+        <option>January</option>
+        <option>February</option>
+        <option>March</option>
+        <option>April</option>
+      </select>
+
+      <input type="date" id="dateFilter" onchange="renderFiles()" />
+      <input placeholder="Search party..." id="search" oninput="renderFiles()" />
+    </div>
+
+    <div id="fileList"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
